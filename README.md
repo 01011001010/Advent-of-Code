@@ -18,7 +18,7 @@ Doing so, just to get the puzzle answer seems, in my humble opinion, pointless o
 So please, if you do take my whole solutions, try to look into the code and see how it works.
 
 Of note is also my custom [utility][util-file], that loads the puzzle inputs directly from the web.
-The file is added as a symlink to each year's subdirectory to allow smooth imports when run in various IDEs/terminals.
+Setting up proper PYTHONPATH env variable might be necessary to allow smooth repo-wide imports when run in various IDEs/terminals.
 See the [Getting Started section](#getting-started) on how to set it up to access your own inputs. Please be mindful to not spam the requests to the AoC server.
 The utility uses memoisation, so calling the `getInput` function multiple times in one run is ok, but rerunning the code many times in a short time window is less so.
 
